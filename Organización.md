@@ -1,4 +1,6 @@
 ### La organización de nuestro proyecto se ha llevado a cabo en distintas etapas:
+
+[INICIO](https://github.com/aigora/twQ103_2223-space_jam/wiki/INICIO)
 ***
 
 
