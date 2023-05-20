@@ -8,3 +8,8 @@ La programación en C es utilizada en este proyecto debido a su eficiencia y cap
 
 Las funciones implementadas en este proyecto pueden incluir la lectura de los ficheros que contienen los datos de las fuentes de agua, extrayendo los parámetros relevantes como el pH y la salinidad. Estos datos pueden ser almacenados en estructuras de datos para su posterior procesamiento.
 Con estas funciones, se pueden realizar análisis estadísticos de los parámetros de las fuentes de agua, como calcular el promedio, el máximo...
+
+![c](https://github.com/aigora/twQ103_2223-space_jam/assets/130643692/bb3fe7f0-b7d3-428f-aaf6-a7353fb866d7)
+***
+
+El objetivo del proyecto "Medio Ambiente" es utilizar la programación en lenguaje C y distintas funciones para analizar la calidad del agua en fuentes de agua de diferentes barrio, es decir, obtener información detallada y precisa sobre los parámetros clave del agua, a fin de identificar problemas y áreas de mejora para la gestión y conservación del agua en cada barrio analizado.
