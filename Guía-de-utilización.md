@@ -1,3 +1,5 @@
+[INICIO](https://github.com/aigora/twQ103_2223-space_jam/wiki/INICIO)
+
 ### El funcionamiento de nuestro programa es muy simple:
 
 1. **Al iniciar el programa** te encontrarás con una interfaz que contiene el título, una bienvenida y las distintas funciones con las que puedes interactuar. El usuario no se tiene que preocupar por pulsar una tecla que no corresponda a ninguna opción ya que el control de errores va a provocar que se pida un valor correcto hasta que se consiga.
