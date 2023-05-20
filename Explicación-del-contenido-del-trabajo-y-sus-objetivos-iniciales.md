@@ -13,3 +13,5 @@ Con estas funciones, se pueden realizar análisis estadísticos de los parámetr
 ***
 
 El objetivo del proyecto "Medio Ambiente" es utilizar la programación en lenguaje C y distintas funciones para analizar la calidad del agua en fuentes de agua de diferentes barrio, es decir, obtener información detallada y precisa sobre los parámetros clave del agua, a fin de identificar problemas y áreas de mejora para la gestión y conservación del agua en cada barrio analizado.
+
+![agua](https://github.com/aigora/twQ103_2223-space_jam/assets/130643692/c87f24da-9fd2-49a6-8a9e-aef2d2559d64)
