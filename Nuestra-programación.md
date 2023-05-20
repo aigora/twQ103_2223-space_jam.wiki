@@ -1,3 +1,5 @@
+
+
 #### La programación de nuestro proyecto se puede resumir en: 
 
 1. Estructura "FuenteAgua": Define una estructura que contiene los parámetros relevantes de una fuente de agua, como pH, conductividad, turbidez, coliformes y nombre.
@@ -14,3 +16,13 @@
 
 En general, nuestro programa permite al usuario obtener información detallada sobre las fuentes de agua en distintos barrios, realizar búsquedas por nombre o parámetros específicos, y filtrar las fuentes de acuerdo con ciertos criterios. La lectura de los datos se realiza a partir de ficheros de texto que contienen la información de las fuentes. Aquí algunos ejemplos de la salida por pantalla: 
 
+**Nuestra Interfaz:**
+![](https://github.com/aigora/twQ103_2223-space_jam/blob/master/Images/Interfaz.JPG)
+***
+
+**Salida por pantalla de la primera función:**
+![1](https://github.com/aigora/twQ103_2223-space_jam/assets/130643692/3b060d45-57ba-4a7d-903e-6aa5ae4e1141)
+***
+
+**Algunos ejemplos de funciones que emplean vectores y recorrido de ficheros:**
+![2](https://github.com/aigora/twQ103_2223-space_jam/assets/130643692/fa104b12-a263-4d4e-bfd4-830f15d0d26e)
