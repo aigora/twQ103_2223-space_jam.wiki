@@ -8,4 +8,3 @@ La programación en C es utilizada en este proyecto debido a su eficiencia y cap
 
 Las funciones implementadas en este proyecto pueden incluir la lectura de los ficheros que contienen los datos de las fuentes de agua, extrayendo los parámetros relevantes como el pH y la salinidad. Estos datos pueden ser almacenados en estructuras de datos para su posterior procesamiento.
 Con estas funciones, se pueden realizar análisis estadísticos de los parámetros de las fuentes de agua, como calcular el promedio, el máximo...
-![c](https://github.com/aigora/twQ103_2223-space_jam/blob/master/Images/c.jpg)
