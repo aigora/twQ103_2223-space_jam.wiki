@@ -2,7 +2,7 @@
 ***
 
 
-#### La programación de nuestro proyecto se puede resumir en: 
+#### La programación de nuestro proyecto se puede resumir en la utilización de diversas funciones que nos permiten interactuar con los ficheros, recogiendo información como la siguiente: 
 
 1. Estructura "FuenteAgua": Define una estructura que contiene los parámetros relevantes de una fuente de agua, como pH, conductividad, turbidez, coliformes y nombre.
 
